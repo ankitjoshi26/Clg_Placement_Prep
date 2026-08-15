@@ -1,0 +1,32 @@
+package Numbers;
+
+import java.util.Scanner;
+
+public class HCF {
+
+    static int findHCF(int a, int b) {
+
+        if (b == 0) {
+            return a;
+        }
+
+        return findHCF(b, a % b);
+    }
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter first number: ");
+        int a = sc.nextInt();
+
+        System.out.print("Enter second number: ");
+        int b = sc.nextInt();
+
+        int hcf = findHCF(a, b);
+
+        System.out.println("HCF = " + hcf);
+
+        sc.close();
+    }
+}
